@@ -1,0 +1,32 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # -----------------------------------------------------------------------
+    # LOCAL WAMP (Alias /goodrich-laravel → public/)
+    # REQUEST_URI will start with /goodrich-laravel/ here.
+    # Filesystem rewrites (no leading /) are relative to this directory, so
+    # "public/..." resolves to c:/wamp64/www/goodrich-laravel/public/...
+    # -----------------------------------------------------------------------
+
+    # Serve existing static assets (css, js, images…) directly from public/
+    RewriteCond %{REQUEST_URI} ^/goodrich-laravel/(.+)
+    RewriteCond %{DOCUMENT_ROOT}/goodrich-laravel/public/%1 -f
+    RewriteRule ^(.+)$ public/$1 [L]
+
+    # Route all other /goodrich-laravel/* requests (PHP routes + home) to
+    # Laravel's front controller via filesystem rewrite.
+    RewriteCond %{REQUEST_URI} ^/goodrich-laravel/
+    RewriteRule ^ public/index.php [L]
+
+    # -----------------------------------------------------------------------
+    # LIVE SERVER (document root is the project root, not public/)
+    # REQUEST_URI starts with / (no /goodrich-laravel/ prefix).
+    # -----------------------------------------------------------------------
+
+    # Serve existing static assets from public/ directly
+    RewriteCond %{DOCUMENT_ROOT}/public%{REQUEST_URI} -f
+    RewriteRule ^(.*)$ public/$1 [L]
+
+    # Route all other requests through Laravel's front controller
+    RewriteRule ^ public/index.php [L]
+</IfModule>
