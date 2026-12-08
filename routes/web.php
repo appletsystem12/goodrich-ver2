@@ -20,3 +20,4 @@ Route::get('/manufacturing-excellence', [ManufacturingController::class, 'index'
 Route::get('/frozen-vegetables', [FrozenVegetablesController::class, 'index'])->name('frozen-vegetables');
 Route::get('/exhibitions', [ExhibitionsController::class, 'index'])->name('exhibitions');
 Route::get('/products/{slug}', [ProductController::class, 'show'])->name('products.show');
+// Testing Git change detection
