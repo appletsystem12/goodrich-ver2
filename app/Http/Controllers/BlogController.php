@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Blog;
 
+// Handles the blog listing and individual blog post pages.
 class BlogController extends Controller
 {
     public function index()

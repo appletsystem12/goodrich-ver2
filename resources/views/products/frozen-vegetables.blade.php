@@ -1,3 +1,4 @@
+{{-- Product page: Frozen Vegetables. --}}
 @extends('layouts.app')
 
 @section('title', 'Frozen Vegetables | GoodRich Cereals')

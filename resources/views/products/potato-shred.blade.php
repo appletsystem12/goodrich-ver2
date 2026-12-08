@@ -1,3 +1,4 @@
+{{-- Product page: Potato Shreds / Slices / Cubes. --}}
 @extends('layouts.app')
 
 @section('title', 'Potato Shreds / Slices / Cubes | GoodRich Cereals')

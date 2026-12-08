@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\MediaType;
 use App\Models\Video;
 
+// Handles the Exhibitions page.
 class ExhibitionsController extends Controller
 {
     public function index()

@@ -1,3 +1,4 @@
+{{-- Product page: Frozen Potato Stix. --}}
 @extends('layouts.app')
 
 @section('title', 'Frozen Potato Stix | GoodRich Cereals')

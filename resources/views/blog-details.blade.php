@@ -1,3 +1,4 @@
+{{-- Single blog post detail page. --}}
 @extends('layouts.app')
 
 @section('title', ($blog->seo?->meta_title ?: $blog->display_title) . ' | GoodRich Cereals')

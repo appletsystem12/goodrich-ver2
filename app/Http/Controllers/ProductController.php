@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+// Handles the individual product detail pages by slug.
 class ProductController extends Controller
 {
     private static array $products = [

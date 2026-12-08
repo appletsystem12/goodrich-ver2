@@ -1,3 +1,4 @@
+{{-- Product page: Pet Food Ingredients. --}}
 @extends('layouts.app')
 
 @section('title', 'Pet Food Ingredients | GoodRich Cereals')

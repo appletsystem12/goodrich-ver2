@@ -1,3 +1,4 @@
+{{-- Exhibitions page. --}}
 @extends('layouts.app')
 
 @section('title', 'Exhibitions | GoodRich Cereals')

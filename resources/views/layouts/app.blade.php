@@ -1,3 +1,4 @@
+{{-- Main site layout (head, header, footer) used by all pages. --}}
 <!DOCTYPE html>
 <html lang="en">
 

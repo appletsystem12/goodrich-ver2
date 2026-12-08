@@ -1,3 +1,4 @@
+{{-- Generic product detail page rendered from product data. --}}
 @extends('layouts.app')
 
 @section('title', $product['name'] . ' | GoodRich Cereals')

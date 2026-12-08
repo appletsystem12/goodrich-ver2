@@ -1,3 +1,4 @@
+{{-- Website home page. --}}
 @extends('layouts.app')
 
 @section('title', 'GoodRich Cereals | Premium Potato Solutions')

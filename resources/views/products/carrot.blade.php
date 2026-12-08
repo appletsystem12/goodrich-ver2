@@ -1,3 +1,4 @@
+{{-- Product page: Dehydrated Carrot. --}}
 @extends('layouts.app')
 
 @section('title', 'Dehydrated Carrot | GoodRich Cereals')

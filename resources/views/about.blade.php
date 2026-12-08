@@ -1,3 +1,4 @@
+{{-- About / Our Story page. --}}
 @extends('layouts.app')
 
 @section('title', 'Our Story | GoodRich Cereals')

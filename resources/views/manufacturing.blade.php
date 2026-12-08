@@ -1,3 +1,4 @@
+{{-- Manufacturing Excellence page. --}}
 @extends('layouts.app')
 
 @section('title', 'Manufacturing Excellence | GoodRich Cereals')

@@ -1,3 +1,4 @@
+{{-- Blog listing page. --}}
 @extends('layouts.app')
 
 @section('title', 'Blog | GoodRich Cereals')

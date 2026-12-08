@@ -1,3 +1,4 @@
+{{-- Contact Us page with enquiry form. --}}
 @extends('layouts.app')
 
 @section('title', 'Contact Us | GoodRich Cereals')

@@ -1,3 +1,4 @@
+{{-- Product page: Instant Mashed Potatoes. --}}
 @extends('layouts.app')
 
 @section('title', 'Instant Mashed Potatoes | GoodRich Cereals')
