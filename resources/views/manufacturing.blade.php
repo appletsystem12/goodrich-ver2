@@ -8,6 +8,23 @@
 <link href="https://cdn.jsdelivr.net/foundation/5.5.0/css/foundationn.css" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.css" rel="stylesheet">
 <style>
+  .video-banner-mute {
+    position: absolute;
+    z-index: 2;
+    right: 20px;
+    bottom: 20px;
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 20px;
+    background: rgba(14, 71, 33, 0.9);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+  }
+  .video-banner-mute:hover {
+    background: #187537;
+  }
+
   /* How It's Made: one potato travels 1 -> 2 -> 3 and drops into the pack as the page scrolls */
   .potato-journey { position: relative; display: inline-block; z-index: 5; }
   .potato-journey__static { display: block; max-width: 100%; }
@@ -43,11 +60,19 @@
 @section('content')
 <div style="overflow-x:hidden">
    <section class="inner_banner_Frozen manf_banner">
-    <div class="text-center">
+    {{-- <div class="text-center">
        <img src="{{ asset('images/manufacturing-field.png') }}" class="img-fluid width-100" />
     </div>
     <div class="inner_banner_content m-0">
       <h1 class="banner-heading-title-2">Manufacturing  <br>Excellence</h1>
+    </div> --}}
+    <div class="video-banner-wrap video_bx" data-video-player>
+      <video autoplay muted loop playsinline preload="auto" class="video-banner">
+        <source src="{{ asset('images/videos/manf-video.mp4') }}" type="video/mp4">
+      </video>
+      <button type="button" class="video-banner-mute" aria-label="Unmute video" aria-pressed="false">
+        Unmute
+      </button>
     </div>
     <div class="slider-marq-wrap">
       <div class="slider-marq-cont">
@@ -74,8 +99,36 @@
             <p>Our plant is equipped with advanced, fully automated dehydration systems designed to preserve the natural quality of potatoes. Using precision-controlled processing, the cooked potato mash is uniformly spread and gently dehydrated under controlled temperatures to retain texture, taste, and nutritional value.</p>
           </div>
           <div class="rgt_bx">
-            <div class="img_bx">
-              <img src="{{ asset('images/manuf-tech.png') }}" class="img-fluid" />
+            <div id="manufacturingTechnologyCarousel" class="carousel slide manufacturing-technology-carousel"
+              data-bs-ride="carousel" data-bs-interval="3500">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="img_bx">
+                    <img src="{{ asset('images/maf-tech-01.png') }}" class="img-fluid" alt="Advanced manufacturing technology" />
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="img_bx">
+                    <img src="{{ asset('images/maf-tech-02.png') }}" class="img-fluid" alt="Potato processing technology" />
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="img_bx">
+                    <img src="{{ asset('images/maf-tech-03.png') }}" class="img-fluid" alt="GoodRich potato processing plant" />
+                  </div>
+                </div>
+              </div>
+
+           
+
+              <div class="carousel-indicators manufacturing-technology-indicators">
+                <button type="button" data-bs-target="#manufacturingTechnologyCarousel" data-bs-slide-to="0"
+                  class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#manufacturingTechnologyCarousel" data-bs-slide-to="1"
+                  aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#manufacturingTechnologyCarousel" data-bs-slide-to="2"
+                  aria-label="Slide 3"></button>
+              </div>
             </div>
           </div>
         </div>
@@ -83,22 +136,21 @@
 </section>
   <section class="premium_sect">
     <div class="container">
-      <div class="row mb-5">
-        <div class="col-md-12 col-lg-6 col-sm-12">
-          <h4 class="bill light-greens">premium</h4>
-          <h3>PROCESSING POTATOES FOR <br> Global Standards with <br> Precision & CONSISTENCY</h3>
+     <div class="row mb-5">
+        <div class="col-md-12 col-lg-12 col-sm-12">
+          <h4 class="bill light-greens">Premium</h4>
+          <h3>PROCESSING POTATOES FOR  Global Standards with  Precision & CONSISTENCY</h3>
           <p>At Goodrich Cereals, manufacturing is elevated to an art of precision and a science of perfection.
             Every process is thoughtfully engineered, seamlessly integrating advanced technology, refined
             expertise, and uncompromising quality standards to deliver products that meet global
             expectations—consistently and flawlessly.</p>
         </div>
-        <div class="col-md-12 col-lg-6 col-sm-12">
-        </div>
-      </div>
+      
+      </div> 
       <div class="row mb-5">
         <div class="col-md-12 col-lg-6 col-sm-12">
           <div class="primeum_yellow_card">
-            <img src="{{ asset('images/potato-plant.png') }}" class="img-fluid">
+            <img src="{{ asset('images/potato-plant.png') }}" class="img-fluid" style="height: 335px; object-fit: cover;border-radius: 20px;">
           </div>
         </div>
         <div class="col-md-12 col-lg-6 col-sm-12">
@@ -171,12 +223,13 @@
           <div class="col-lg-3 col-md-6 col-sm-12">
             <h3 class="heading_title mt-7">How It's Made</h3>
             <p class="sab_title">From Farm to Flake</p>
-            <div class="card_hw_md">
+            <div class="card_hw_md mt-175">
               <h4>Then</h4>
               <div class="hw_md_img">
                 <img src="{{ asset('images/made-5.png') }}" />
                 <h3>WASHED to Perfection</h3>
               </div>
+              <p>Every potato is thoroughly cleaned and prepared to preserve its natural quality and freshness.</p>
             </div>
           </div>
           <div class="col-lg-3 col-md-6 col-sm-12 d-none d-lg-block">
@@ -194,7 +247,7 @@
             </div>
           </div>
           <div class="col-lg-4 col-md-6 col-sm-12">
-            <div class="card_hw_md">
+            <div class="card_hw_md mt-50">
               <h4>Goodness Starts With</h4>
               <div class="hw_md_img">
                 <img src="{{ asset('images/made-6.png') }}" />
@@ -203,7 +256,7 @@
               <p>We work closely with trusted farming networks to ensure only the best potatoes make it into
                 our process.</p>
             </div>
-            <div class="card_hw_md">
+            <div class="card_hw_md mt-50">
               <h4>The Real Game</h4>
               <div class="hw_md_img">
                 <img src="{{ asset('images/made-7.png') }}" />
@@ -238,10 +291,10 @@
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-10 col-md-12">
-            <div id="manfiCarousel" class="carousel slide facilities-carousel" data-bs-ride="carousel">
-              <div class="carousel-inner">
-                @for($i = 0; $i < 4; $i++)
-                <div class="carousel-item {{ $i === 0 ? 'active' : '' }}">
+            <div  class="facilities-carousel" >
+            
+              
+                <div class="carousel-item">
                   <div class="manfig_card">
                     <div class="manfig_img">
                       <img src="{{ asset('images/soler-banner.png') }}" class="img-fluid" />
@@ -261,19 +314,14 @@ manufacturing ecosystem reflects a conscious shift
 towards cleaner, renewable power—significantly reducing 
 our environmental impact while maintaining high 
 production efficiency.</p>
-                        <button class="btn">KNOW MORE</button>
+                     
                       </div>
                     </div>
                   </div>
                 </div>
-                @endfor
-              </div>
-              <div class="carousel-indicators facilities-carousel-indicators">
-                @for($i = 0; $i < 4; $i++)
-                <button type="button" data-bs-target="#manfiCarousel" data-bs-slide-to="{{ $i }}"
-                  @class(['active' => $i === 0]) aria-label="Slide {{ $i + 1 }}"></button>
-                @endfor
-              </div>
+               
+             
+             
             </div>
           </div>
         </div>
@@ -321,6 +369,26 @@ production efficiency.</p>
 
 @push('scripts')
 <script>
+  (function () {
+    const player = document.querySelector('[data-video-player]');
+    if (!player) return;
+
+    const video = player.querySelector('video');
+    const muteButton = player.querySelector('.video-banner-mute');
+
+    function updateMuteButton() {
+      muteButton.textContent = video.muted ? 'Unmute' : 'Mute';
+      muteButton.setAttribute('aria-label', video.muted ? 'Unmute video' : 'Mute video');
+      muteButton.setAttribute('aria-pressed', String(!video.muted));
+    }
+
+    muteButton.addEventListener('click', () => {
+      video.muted = !video.muted;
+      updateMuteButton();
+    });
+
+  })();
+
   // How It's Made: as the page scrolls, the potato moves down through stages 1-3 (dirty -> washed ->
   // dehydrated), cross-fading at each stop, then shrinks into the pack, which bounces when it lands.
   (function () {

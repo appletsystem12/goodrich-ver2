@@ -96,11 +96,12 @@ control systems.</div>
     </div>
   </section>
 
-  <section class="treatment-section">
+ 
+<section class="treatment-section">
     <div class="container container-fluid">
       <div class="row align-items-center">
         <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
-          <h4 class="treatment-title sequel">Treatment and Ingredient Options</h4>
+                 <h4 class="treatment-title sequel">Treatment and Ingredient Options</h4>
           <p class="treatment-text">Controlled heat treatment options such as infrared processing
 and steam sterilization can be applied for microbiological
 reduction or to incorporate a validated kill step, depending on
@@ -112,7 +113,14 @@ deliver enhanced color and ﬂavor characteristics. Organic options
 can be explored based on customer requirements, along with the
 ﬂexibility to develop custom specifications tailored to specific
 applications and processing conditions.</p>
-          <h4 class="treatment-title sequel mt-5">Sun-Dried Tomato Applications</h4>
+           </div>
+             <div class="col-lg-6 d-flex flex-column gap-3">
+          <div><img src="{{ asset('images/image_07.webp') }}" alt="Cabbage Applications" width="600" class="img-fluid" /></div>
+</div>
+</div>
+<div class="row align-items-center">
+        <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
+                <h4 class="treatment-title sequel mt-5">Sun-Dried Tomato Applications</h4>
           <p class="treatment-text mb-0">Goodrich sun-dried tomatoes are widely used across a range of
 food applications including seasoning blends, sauces, soups,
 ready meals, and snack products. They are also commonly used
@@ -121,13 +129,12 @@ meat systems, where they contribute to ﬂavor intensity, color,
 and visual appeal. Additionally, they are used in pet food
 formulations and other functional food applications.</p>
         </div>
-        <div class="col-lg-6 d-flex justify-content-center">
-          <div><img src="{{ asset('images/tomato-applications.jpg') }}" alt="Sun-Dried Tomato Applications" width="500" class="img-fluid rounded-4" /></div>
+        <div class="col-lg-6 d-flex flex-column gap-3 mt-3">
+          <div><img src="{{ asset('images/image_08.webp') }}" alt="Cabbage Applications" width="600" class="img-fluid" /></div>
         </div>
       </div>
     </div>
   </section>
-
   <section class="container pt-5">
     <div class="ing-block">
       <div class="ing-heading-row">

@@ -45,41 +45,42 @@ standards, our products are trusted by food manufacturers, foodservice operators
         ['img' => 'spinach-round.png', 'title' => 'SPINACH', 'color' => 'orange',
           'pkgA' => ['5 kg','1 kg','500 gm'], 'pkgB' => ['30 kg','10 kg','10 kg'],
           'desc' => 'Goodrich Spinach is sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Spinach'],
+          'ingredient' => 'Spinach', 'activeMonths' => ['Feb', 'Sep', 'Oct', 'Nov']],
         ['img' => 'capsicum-round.png', 'title' => 'RED, YELLOW &amp; GREEN PEPPER', 'color' => 'orange',
           'pkgA' => ['5 kg','1 kg','500 gm'], 'pkgB' => ['30 kg','10 kg','10 kg'],
           'desc' => 'Goodrich Red, Yellow &amp; Green Pepper is sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Red, Yellow &amp; Green Pepper'],
+          'ingredient' => 'Red, Yellow &amp; Green Pepper', 'activeMonths' => ['Jan', 'Feb', 'Mar','Sep', 'Oct', 'Nov']],
         ['img' => 'brocoli-round.png', 'title' => 'BROCCOLI', 'color' => 'orange',
           'pkgA' => ['5 kg','1 kg','500 gm'], 'pkgB' => ['30 kg','10 kg','10 kg'],
           'desc' => 'Goodrich Broccoli is sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Broccoli'],
+          'ingredient' => 'Broccoli', 'activeMonths' => ['Aug', 'Sep']],
         ['img' => 'peas-round.png', 'title' => 'GREEN PEAS', 'color' => 'lightGreen',
           'pkgA' => ['5 kg','1 kg','500 gm'], 'pkgB' => ['30 kg','10 kg','10 kg'],
           'desc' => 'Goodrich Green Peas are sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Green peas'],
+          'ingredient' => 'Green peas', 'activeMonths' => ['Oct', 'Nov']],
         ['img' => 'corn-round.png', 'title' => 'SWEET CORN', 'color' => 'lightGreen',
           'pkgA' => ['1 kg','500 gm'], 'pkgB' => ['30 kg','30 kg'],
           'desc' => 'Goodrich Sweet Corn is sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Sweet Corn'],
+          'ingredient' => 'Sweet Corn', 'activeMonths' => ['Jun', 'Jul', 'Oct', 'Nov']],
         ['img' => 'carrot-round.png', 'title' => 'CARROT', 'color' => 'lightGreen',
           'pkgA' => ['5 kg','1 kg','500 gm'], 'pkgB' => ['30 kg','10 kg','10 kg'],
           'desc' => 'Goodrich Carrot is sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Carrot'],
+          'ingredient' => 'Carrot', 'activeMonths' => ['Aug', 'Sep', 'Oct', 'Nov']],
            ['img' => 'mix-veg-round.png', 'title' => 'MIX VEGETABLES', 'color' => 'darkGreen',
           'pkgA' => ['5 kg','1 kg','500 gm'], 'pkgB' => ['30 kg','10 kg','10 kg'],
           'desc' => 'Goodrich Mix Vegetables is sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Mix Vegetables'],
+          'ingredient' => 'Mix Vegetables', 'activeMonths' => ['Jan', 'Feb', 'Mar','Sep', 'Oct', 'Nov']],
         ['img' => 'beans-round.png', 'title' => 'GREEN BEANS', 'color' => 'darkGreen',
           'pkgA' => ['5 kg','1 kg','500 gm'], 'pkgB' => ['30 kg','10 kg','10 kg'],
           'desc' => 'Goodrich Green Beans is sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Green Beans'],
+          'ingredient' => 'Green Beans', 'activeMonths' => ['Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep']],
         ['img' => 'cauli-round.png', 'title' => 'CAULIFLOWER', 'color' => 'darkGreen',
           'pkgA' => ['5 kg','1 kg','500 gm'], 'pkgB' => ['30 kg','10 kg','10 kg'],
           'desc' => 'Goodrich Cauliflower is sourced from premium farms and harvested at the perfect stage of maturity to preserve their natural sweetness, vibrant color, and tender texture.',
-          'ingredient' => 'Cauliflower'],
+          'ingredient' => 'Cauliflower', 'activeMonths' => ['Jun', 'Oct']],
       
       ];
+      $months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
       @endphp
 
       @foreach($veggies as $veg)
@@ -102,22 +103,19 @@ standards, our products are trusted by food manufacturers, foodservice operators
                 </tr>
               </tbody>
             </table> --}}
-        <div class="carrot_calender_list">
-        <div class="calender_name active">Jan</div>
-        <div class="calender_name active">Feb</div>
-        <div class="calender_name active">Mar</div>
-        <div class="calender_name ">Apr</div>
-        <div class="calender_name ">May</div>
-        <div class="calender_name ">Jun</div>
-        <div class="calender_name ">Jul</div>
-        <div class="calender_name ">Aug</div>
-        <div class="calender_name ">Sep</div>
-        <div class="calender_name ">Oct</div>
-        <div class="calender_name active">Nov</div>
-        <div class="calender_name active">Dec</div>
-      </div>
+            <div class="carrot_calender_list" aria-label="Availability months for {{ strip_tags($veg['title']) }}">
+              @foreach($months as $month)
+              <button type="button" class="calender_name {{ in_array($month, $veg['activeMonths'], true) ? 'active' : '' }}"
+                aria-pressed="{{ in_array($month, $veg['activeMonths'], true) ? 'true' : 'false' }}"
+                aria-label="Toggle {{ $month }} availability for {{ strip_tags($veg['title']) }}">
+                {{ $month }}
+              </button>
+              @endforeach
+            </div>
             <div class="text-center">
-              <button class="btn btn-green">Know More &rarr;</button>
+              <button type="button" class="btn btn-green veg-details-toggle" aria-expanded="false">
+                Know More &rarr;
+              </button>
             </div>
             <div class="veg-extra-text d-none mt-4">
               <p>{!! $veg['desc'] !!} Each piece is frozen separately to lock in freshness, flavor, and
@@ -208,4 +206,29 @@ standards, our products are trusted by food manufacturers, foodservice operators
   </section>
 </div>
 @endsection
+
+@push('scripts')
+<script>
+  document.querySelectorAll('.veg-card').forEach((card) => {
+    card.querySelectorAll('.calender_name').forEach((monthButton) => {
+      monthButton.addEventListener('click', () => {
+        const isActive = monthButton.classList.toggle('active');
+        monthButton.setAttribute('aria-pressed', String(isActive));
+      });
+    });
+
+    const detailsButton = card.querySelector('.veg-details-toggle');
+    const details = card.querySelector('.veg-extra-text');
+
+    if (detailsButton && details) {
+      detailsButton.addEventListener('click', () => {
+        const isExpanded = detailsButton.getAttribute('aria-expanded') !== 'true';
+        detailsButton.setAttribute('aria-expanded', String(isExpanded));
+        details.classList.toggle('d-none', !isExpanded);
+        detailsButton.innerHTML = isExpanded ? 'Know Less &larr;' : 'Know More &rarr;';
+      });
+    }
+  });
+</script>
+@endpush
 

@@ -24,12 +24,12 @@
 
   <section class="inner_banner_Frozen cabbage_banner">
     <div class="text-center">
-      <img src="{{ asset('images/Spinach-banner.png') }}" class="img-fluid" style="width: 100%" alt="Dehydrated Vegetables" />
+      <img src="{{ asset('images/spinach-banner.jpeg') }}" class="img-fluid" style="width: 100%" alt="Dehydrated Vegetables" />
     </div>
     <div class="inner_banner_content m-0">
       <h1 class="banner-heading-title mb-2 font-92">Spinach</h1>
-      <p class="banner-sub-title" style="color: #fff;">Spinacia Oleracea || Vegetables</p>
-      <h3 class="banner-heading-title-1" style="color: #fff;">Ingredient Solutions <br> for Consistent Food <br> Processing</h3>
+      <p class="banner-sub-title">Spinacia Oleracea || Vegetables</p>
+      <h3 class="banner-heading-title-1" >Ingredient Solutions <br> for Consistent Food <br> Processing</h3>
     </div>
   </section>
 
@@ -109,7 +109,7 @@ conditions.</p>
 depending on end-use requirements.</p>
         </div>
         <div class="col-lg-6 d-flex flex-column gap-3">
-          <div><img src="{{ asset('images/spinach-treatment.jpg') }}" alt="Spinach Treatment Options" width="600" class="img-fluid rounded-4" /></div>
+          <div><img src="{{ asset('images/image_05.webp') }}" alt="Spinach Treatment Options" width="600" class="img-fluid rounded-4" /></div>
         </div>
       </div>
       <div class="row align-items-center">
@@ -125,7 +125,7 @@ texture, and nutritional value.</p>
 various formulations.</p>
         </div>
         <div class="col-lg-6 d-flex flex-column gap-3 mt-3">
-          <div><img src="{{ asset('images/spinach-applications.jpg') }}" alt="Spinach Applications" width="600" class="img-fluid rounded-4" /></div>
+          <div><img src="{{ asset('images/image_06.webp') }}" alt="Spinach Applications" width="600" class="img-fluid rounded-4" /></div>
         </div>
       </div>
     </div>

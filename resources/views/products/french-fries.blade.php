@@ -14,9 +14,9 @@
 
   <section class="inner_banner_Frozen">
     <div class="text-center">
-      <img src="{{ asset('images/FrenchFries.png') }}" class="img-fluid frenchfries_banner" style="width: 100%;" />
+      <img src="{{ asset('images/FrenchFries.jpeg') }}" class="img-fluid frenchfries_banner" style="width: 100%;" />
     </div>
-    <div class="inner_banner_content">
+    <div class="inner_banner_content" style="margin-left:100px">
      <h1 class="banner-heading-title mb-3 font-92">French Fries</h1>
      <h3 class="banner-heading-title-1">PREMIUM IRRESISTABLE <br> TASTE ALWAYS</h3>
     </div>

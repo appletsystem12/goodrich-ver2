@@ -27,8 +27,8 @@
     </div>
     <div class="inner_banner_content m-0">
       <h1 class="banner-heading-title mb-2 font-92">Beans</h1>
-      <p class="banner-sub-title" style="color: #fff">Phaseolus Vulgaris || Vegetables</p>
-      <h3 class="banner-heading-title-1" style="color: #fff">Ingredient Solutions <br> for Consistent Food <br> Processing</h3>
+      <p class="banner-sub-title">Phaseolus Vulgaris || Vegetables</p>
+      <h3 class="banner-heading-title-1">Ingredient Solutions <br> for Consistent Food <br> Processing</h3>
     </div>
   </section>
 
@@ -91,11 +91,13 @@ control systems.</div>
     </div>
   </section>
 
-  <section class="treatment-section">
+
+
+    <section class="treatment-section">
     <div class="container container-fluid">
       <div class="row align-items-center">
         <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
-          <h4 class="treatment-title sequel">Treatment and Ingredient Options</h4>
+             <h4 class="treatment-title sequel">Treatment and Ingredient Options</h4>
           <p class="treatment-text">Controlled heat treatment options such as infrared processing
 and steam sterilization can be applied for microbiological
 reduction or to incorporate a validated kill step, depending on
@@ -106,15 +108,23 @@ compliant formulations.</p>
 requirements, along with the ﬂexibility to develop custom
 speciﬁcations tailored to speciﬁc applications and processing
 conditions.</p>
-          <h4 class="treatment-title sequel mt-5">Green Beans Applications</h4>
+   
+           </div>
+             <div class="col-lg-6 d-flex flex-column gap-3">
+          <div><img src="{{ asset('images/image_01.webp') }}" alt="Carrot Applications" width="600" class="img-fluid" /></div>
+</div>
+</div>
+<div class="row align-items-center">
+        <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
+               <h4 class="treatment-title sequel mt-5">Green Beans Applications</h4>
           <p class="treatment-text mb-0">Goodrich dehydrated green beans are used across a wide range
 of food applications including pasta and noodle products, snack
 systems, salads, sauces, soups, and ready meals. They are also
 widely used in dehydrated meal kits and pet food formulations,
 where they contribute to texture, color, and nutritional value.</p>
         </div>
-        <div class="col-lg-6 d-flex justify-content-center">
-          <div><img src="{{ asset('images/beans-soup.jpg') }}" alt="Green Beans Applications" width="500" class="img-fluid rounded-4" /></div>
+        <div class="col-lg-6 d-flex flex-column gap-3 mt-3">
+          <div><img src="{{ asset('images/image_02.webp') }}" alt="Green Beans Applications" width="600" class="img-fluid" /></div>
         </div>
       </div>
     </div>

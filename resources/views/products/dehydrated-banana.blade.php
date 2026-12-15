@@ -14,7 +14,7 @@
 @section('content')
 <div style="overflow-x:hidden">
 
-  <section class="inner_banner_Frozen cabbage_banner {{ file_exists(public_path('images/banana-banner.png')) ? '' : 'banana_banner_plain' }}">
+  {{-- <section class="inner_banner_Frozen cabbage_banner {{ file_exists(public_path('images/banana-banner.png')) ? '' : 'banana_banner_plain' }}">
     @if (file_exists(public_path('images/banana-banner.png')))
     <div class="text-center">
       <img src="{{ asset('images/banana-banner.png') }}" class="img-fluid" />
@@ -23,6 +23,16 @@
     <div class="inner_banner_content m-0">
       <h1 class="banner-heading-title mb-3 font-92">Banana</h1>
        <h3 class="banner-heading-title-1" style="color:#fff">Musa Acuminata <br> Banana || Fruits</h3>
+    </div>
+  </section> --}}
+    <section class="inner_banner_Frozen">
+    <div class="text-center">
+      <img src="{{ asset('images/Banana-banner.jpeg') }}" class="img-fluid" style="width: 100%;"  />
+     
+    </div>
+    <div class="inner_banner_content">
+       <h1 class="banner-heading-title mb-3 font-92">Banana</h1>
+      <h3 class="banner-heading-title-1" >Musa Acuminata <br> Banana || Fruits</h3>
     </div>
   </section>
 
@@ -64,7 +74,7 @@ supported by strong procurement and quality control systems.</div>
   </section>
 
   <section class="carrot_calender_sect">
-    <img src="{{ asset('images/carrot-bg-n.png') }}" class="carrot_calender_bg" />
+    <img src="{{ asset('images/Banana_bg.jpg') }}" class="carrot_calender_bg" />
     <div class="container">
       <h3>banana</h3>
       <div class="carrot_calender_list">
@@ -101,7 +111,7 @@ speciﬁcations tailored to speciﬁc applications and processing
 conditions.</p>
            </div>
              <div class="col-lg-6 d-flex flex-column gap-3">
-          <div><img src="{{ asset('images/option-a-n.png') }}" alt="Banana Treatment Options" width="600" class="img-fluid" /></div>
+          <div><img src="{{ asset('images/image_13.webp') }}" alt="Banana Treatment Options" width="600" class="img-fluid" /></div>
 </div>
 </div>
 <div class="row align-items-center">
@@ -114,11 +124,13 @@ smoothies, infant foods, and healthy snacks, where it contributes
 natural sweetness and ﬂavor.</p>
         </div>
         <div class="col-lg-6 d-flex flex-column gap-3 mt-3">
-          <div><img src="{{ asset('images/option-b-n.png') }}" alt="Banana Applications" width="600" class="img-fluid" /></div>
+          <div><img src="{{ asset('images/image_14.webp') }}" alt="Banana Applications" width="600" class="img-fluid" /></div>
         </div>
       </div>
     </div>
   </section>
+
+  
 
   <section class="container pt-5">
     <div class="ing-block">

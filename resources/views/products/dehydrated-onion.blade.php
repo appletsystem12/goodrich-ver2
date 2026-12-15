@@ -14,15 +14,15 @@
 @section('content')
 <div style="overflow-x:hidden">
 
-  <section class="inner_banner_Frozen cabbage_banner {{ file_exists(public_path('images/onion-banner.png')) ? '' : 'onion_banner_plain' }}">
-    @if (file_exists(public_path('images/onion-banner.png')))
+  <section class="inner_banner_Frozen cabbage_banner {{ file_exists(public_path('images/onion-banner.jpeg')) ? '' : 'onion_banner_plain' }}">
+    @if (file_exists(public_path('images/onion-banner.jpeg')))
     <div class="text-center">
-      <img src="{{ asset('images/onion-banner.png') }}" class="img-fluid" />
+      <img src="{{ asset('images/onion-banner.jpeg') }}" class="img-fluid" />
     </div>
     @endif
     <div class="inner_banner_content m-0">
       <h1 class="banner-heading-title mb-3 font-92">Onion</h1>
-       <h3 class="banner-heading-title-1" style="color:#fff">Allium Cepa <br> Onion || Vegetables</h3>
+       <h3 class="banner-heading-title-1">Allium Cepa <br> Onion || Vegetables</h3>
     </div>
   </section>
 
@@ -64,7 +64,7 @@ supported by strong procurement and quality control systems.</div>
   </section>
 
   <section class="carrot_calender_sect">
-    <img src="{{ asset('images/carrot-bg-n.png') }}" class="carrot_calender_bg" />
+    <img src="{{ asset('images/Onion_bg.jpg') }}" class="carrot_calender_bg" />
     <div class="container">
       <h3>onion</h3>
       <div class="carrot_calender_list">
@@ -101,7 +101,7 @@ speciﬁcations tailored to speciﬁc applications and processing
 conditions.</p>
            </div>
              <div class="col-lg-6 d-flex flex-column gap-3">
-          <div><img src="{{ asset('images/option-a-n.png') }}" alt="Onion Treatment Options" width="600" class="img-fluid" /></div>
+          <div><img src="{{ asset('images/image_09.webp') }}" alt="Onion Treatment Options" width="600" class="img-fluid" /></div>
 </div>
 </div>
 <div class="row align-items-center">
@@ -114,7 +114,7 @@ seasonings, meat and savoury products, and convenience foods,
 where it contributes rich savoury ﬂavor and aroma.</p>
         </div>
         <div class="col-lg-6 d-flex flex-column gap-3 mt-3">
-          <div><img src="{{ asset('images/option-b-n.png') }}" alt="Onion Applications" width="600" class="img-fluid" /></div>
+          <div><img src="{{ asset('images/image_10.webp') }}" alt="Onion Applications" width="600" class="img-fluid" /></div>
         </div>
       </div>
     </div>

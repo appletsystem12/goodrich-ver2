@@ -10,7 +10,7 @@
 <div style="overflow-x:hidden">
   <section class="banner-bg">
     <div class="banner-inner-home">
-        <img src="{{ asset('images/home-banner.jpeg') }}" class="home-img" />
+        <img src="{{ asset('images/home-banner-n.jpeg') }}" class="home-img" />
     
       <div  class="banner-content">
         <div class="container">
@@ -97,19 +97,19 @@
         <div class="rounded-4 p-3 mb-lg-5 chips-container-inner" style="background: #187537;">
           <div class="d-flex justify-content-lg-evenly justify-content-between align-items-center sequel text-white font-12 ps-lg-5 ps-md--5 ps-sm-5">
             <div class="d-flex flex-column align-items-center">
-              <div><img src="{{ asset('images/homemade-taste.png') }}" width="90" class="img-fluid"></div>
-              <div>HOME</div>
-              <div>MADE TASTE</div>
+              <div><img src="{{ asset('images/quick-preparations.png') }}" width="90" class="img-fluid"></div>
+              <div>QUICK</div>
+              <div>PREPARATION</div>
             </div>
             <div class="d-flex flex-column align-items-center">
-              <div><img src="{{ asset('images/real-potatoes.png') }}" width="90" class="img-fluid"></div>
-              <div>&nbsp;</div>
-              <div>REAL POTATOES</div>
+              <div><img src="{{ asset('images/trusted-globally.png') }}" width="90" class="img-fluid"></div>
+              <div>Trusted</div>
+              <div>Globally</div>
             </div>
             <div class="d-flex flex-column align-items-center">
-              <div><img src="{{ asset('images/flavors.png') }}" width="95" class="img-fluid"></div>
-              <div>NO ARTIFICIAL</div>
-              <div>FLAVORS</div>
+              <div><img src="{{ asset('images/authentic-potato-taste.png') }}" width="95" class="img-fluid"></div>
+              <div>Authentic</div>
+              <div>Potato Taste</div>
             </div>
           </div>
         </div>
@@ -127,7 +127,7 @@
             <div class="real-potato-contaniner">
             <div class="real-potato-inner">
               <div class="real-potato-lft">
-                 <img src="{{ asset('images/y-rainbow.png') }}" class="img-fluid rainbow-img"/>
+                 <img src="{{ asset('images/y-rainbow.png') }}" class="img-fluid rainbow-img blink"/>
                      <div class="real-potato-cont">
                        <h4>THINK POTATO. <span>THINK GOODRICH.</span>
                        </h4>
@@ -243,11 +243,15 @@
      <div id="carouselExampleIndicators" class="owl-carousel owl-theme">
        <div class="cont-box active">
          <h4>OUR MISSION</h4>
-         <p>Our mission is to give our customers a competitive edge by elevating everyday food products through innovation...</p>
+         <p>At Goodrich Cereals, our mission is to transform agricultural produce into premium-quality...</p>
+       </div>
+       <div class="cont-box">
+         <h4>OUR VISION</h4>
+         <p>Our vision is to establish Goodrich Cereals as a globally recognized  and trusted leader in potato...</p>
        </div>
        <div class="cont-box">
          <h4>OUR PRODUCTS</h4>
-         <p>Our mission is to give our customers a competitive edge by elevating everyday food products through innovation...</p>
+         <p>Our innovative food ingredients cater to diverse food industry applications, providing convenience, ... </p>
        </div>
      </div>
    </div>
@@ -316,11 +320,11 @@
        <div class="certification_list">
         <div class="container">
            <div id="carouselExampleCERTIFICATIONS" class="certification_wrapp owl-carousel owl-theme">
-                   <div class="certification-item">
-                       <img src="{{ asset('images/certificates/brcgs.webp') }}">
+                   <div class="certification-item" style="width: 175px;">
+                       <img src="{{ asset('images/brcgs.png') }}">
                   </div>
                   <div class="certification-item">
-                     <img src="{{ asset('images/certificates/fda-us.webp') }}">
+                       <img src="{{ asset('images/certificates/haccp-certified.webp') }}">
                   </div>
                   <div class="certification-item">
                           <img src="{{ asset('images/certificates/fieo.webp') }}">
@@ -328,23 +332,32 @@
                   <div class="certification-item">
                             <img src="{{ asset('images/certificates/fssai.webp') }}">
                    </div>
-                   <div class="certification-item">
-                       <img src="{{ asset('images/certificates/haccp-certified.webp') }}">
+                    <div class="certification-item" style="width: 175px;">
+                       <img src="{{ asset('images/c-logo.png') }}" >
                   </div>
                   <div class="certification-item">
                        <img src="{{ asset('images/certificates/halal.webp') }}">
                   </div>
-                    <div class="certification-item">
-                       <img src="{{ asset('images/certificates/halal-indonesia.webp') }}">
+                    <div class="certification-item" style="width: 175px;">
+                       <img src="{{ asset('images/halal-indonesia.png') }}">
                   </div>
+                   
+                  <div class="certification-item">
+                     <img src="{{ asset('images/certificates/fda-us.webp') }}">
+                  </div>
+
                     <div class="certification-item">
                        <img src="{{ asset('images/certificates/iso-22000-2015.webp') }}">
                   </div>
-                   <div class="certification-item">
-                       <img src="{{ asset('images/certificates/paa.webp') }}">
+                   <div class="certification-item" style="width: 175px;">
+                       <img src="{{ asset('images/zed-gold.png') }}">
                   </div>
-                   <div class="certification-item">
+
+                  <div class="certification-item">
                        <img src="{{ asset('images/certificates/star-export.webp') }}">
+                  </div>
+                  <div class="certification-item">
+                       <img src="{{ asset('images/certificates/paa.webp') }}">
                   </div>
            </div>
    </div>
@@ -589,7 +602,7 @@
       loop: true,
       margin: 20,
       nav: true,
-      autoplay: true,
+      autoplay: false,
       dots: false,
        autoWidth: true,
         navText: [

@@ -12,7 +12,7 @@
       <img src="{{ asset('images/frozen-cube-banner-mob.png') }}" class="img-fluid d-lg-none" />
     </div>
     <div class="inner_banner_content m-0 w-100">
-      <h1 class="banner-heading-title mb-3 font-92">Frozen Slices/ cubes/ Dices</h1>
+      <h1 class="banner-heading-title mb-3 font-92">Frozen Slices/ Cubes/ Dices</h1>
        <!-- <h3 class="banner-heading-title-1">Precision-Cut Potatoes.</h3> -->
     </div>
   </section>
@@ -87,24 +87,27 @@ applications.</p>
     <h2 class="text-center consistency-title">EVERY BATCH IS BUILT FOR CONSISTENCY AT SCALE.</h2>
 
     <div class="row g-4 mb-5 align-items-stretch">
-      <div class="col-lg-4">
-        <div class="custom-slider" id="slider1">
-          <div class="consistency-card-left">
-            <div class="slide-images text-center w-100">
-              <img src="{{ asset('images/cube-slices.png') }}" class="img-fluid slide-img active" alt="Frozen Potato Slices 1">
-              <img src="{{ asset('images/frozen-vegetable.png') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 2" style="display:none;">
-              <img src="{{ asset('images/cube-slices.png') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 3" style="display:none;">
-              <img src="{{ asset('images/frozen-vegetable.png') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 4" style="display:none;">
+      
+   
+       <div class="col-lg-4">
+          <div class="custom-slider" id="slider1">
+            <div class="consistency-card-left">
+              <div class="slide-images text-center w-100">
+              <img src="{{ asset('images/ph-01.jpg') }}" class="img-fluid slide-img active" alt="Frozen Potato Slices 1">
+               <img src="{{ asset('images/ph-02.jpg') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 2" style="display:none;">
+              <img src="{{ asset('images/ph-03.jpg') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 3" style="display:none;">
+             
+            
+              </div>
             </div>
-            <button type="button" class="custom-slider-arrow custom-slider-prev" onclick="changeSlide('slider1', -1)" aria-label="Previous slide">
-             <img src="{{ asset('images/previous.png') }}" class="img-fluid" alt="Previous slide">
-            </button>
-            <button type="button" class="custom-slider-arrow custom-slider-next" onclick="changeSlide('slider1', 1)" aria-label="Next slide">
-              <img src="{{ asset('images/next.png') }}" class="img-fluid" alt="Next slide">
-            </button>
+            <div class="custom-indicators">
+              <span class="custom-dot active" onclick="changeSlide('slider1', 0)"></span>
+              <span class="custom-dot" onclick="changeSlide('slider1', 1)"></span>
+              <span class="custom-dot" onclick="changeSlide('slider1', 2)"></span>
+             
+            </div>
           </div>
         </div>
-      </div>
       <div class="col-lg-8">
         <div class="consistency-card-right">
           <h3 class="consistency-card-title">FROZEN POTATO SLICES</h3>
@@ -136,24 +139,25 @@ applications.</p>
     </div>
 
     <div class="row g-4 mb-5 align-items-stretch">
-      <div class="col-lg-4">
-        <div class="custom-slider" id="slider2">
-          <div class="consistency-card-left">
-            <div class="slide-images text-center w-100">
-              <img src="{{ asset('images/potato-shred.png') }}" class="img-fluid slide-img active" alt="Frozen Potato Shreds 1">
-              <img src="{{ asset('images/potato-shred-mob.png') }}" class="img-fluid slide-img" alt="Frozen Potato Shreds 2" style="display:none;">
-              <img src="{{ asset('images/potato-shred.png') }}" class="img-fluid slide-img" alt="Frozen Potato Shreds 3" style="display:none;">
-              <img src="{{ asset('images/potato-shred-mob.png') }}" class="img-fluid slide-img" alt="Frozen Potato Shreds 4" style="display:none;">
+         <div class="col-lg-4">
+          <div class="custom-slider" id="slider2">
+            <div class="consistency-card-left">
+              <div class="slide-images text-center w-100">
+              <img src="{{ asset('images/fd-01.jpg') }}" class="img-fluid slide-img active" alt="Frozen Potato Slices 1">
+              <img src="{{ asset('images/fd-02.jpg') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 2" style="display:none;">
+              <img src="{{ asset('images/fd-03.jpg') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 3" style="display:none;">
+             
+           
+              </div>
             </div>
-            <button type="button" class="custom-slider-arrow custom-slider-prev" onclick="changeSlide('slider2', -1)" aria-label="Previous slide">
-              <img src="{{ asset('images/previous.png') }}" class="img-fluid" alt="Previous slide">
-            </button>
-            <button type="button" class="custom-slider-arrow custom-slider-next" onclick="changeSlide('slider2', 1)" aria-label="Next slide">
-              <img src="{{ asset('images/next.png') }}" class="img-fluid" alt="Next slide">
-            </button>
+            <div class="custom-indicators">
+              <span class="custom-dot active" onclick="changeSlide('slider2', 0)"></span>
+              <span class="custom-dot" onclick="changeSlide('slider2', 1)"></span>
+              <span class="custom-dot" onclick="changeSlide('slider2', 2)"></span>
+             
+            </div>
           </div>
         </div>
-      </div>
       <div class="col-lg-8">
         <div class="consistency-card-right">
           <h3 class="consistency-card-title">FROZEN POTATO SHREDS</h3>
@@ -185,24 +189,25 @@ applications.</p>
       </div>
     </div>
        <div class="row g-4 align-items-stretch">
-      <div class="col-lg-4">
-        <div class="custom-slider" id="slider3">
-          <div class="consistency-card-left">
-            <div class="slide-images text-center w-100">
-              <img src="{{ asset('images/potato-shred.png') }}" class="img-fluid slide-img active" alt="Frozen Potato Shreds 1">
-              <img src="{{ asset('images/potato-shred-mob.png') }}" class="img-fluid slide-img" alt="Frozen Potato Shreds 2" style="display:none;">
-              <img src="{{ asset('images/potato-shred.png') }}" class="img-fluid slide-img" alt="Frozen Potato Shreds 3" style="display:none;">
-              <img src="{{ asset('images/potato-shred-mob.png') }}" class="img-fluid slide-img" alt="Frozen Potato Shreds 4" style="display:none;">
+          <div class="col-lg-4">
+          <div class="custom-slider" id="slider3">
+            <div class="consistency-card-left">
+              <div class="slide-images text-center w-100">
+              <img src="{{ asset('images/ps-01.jpg') }}" class="img-fluid slide-img active" alt="Frozen Potato Slices 1">
+               <img src="{{ asset('images/ps-02.jpg') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 2" style="display:none;">
+              <img src="{{ asset('images/ps-03.jpg') }}" class="img-fluid slide-img" alt="Frozen Potato Slices 3" style="display:none;">
+              
+              
+              </div>
             </div>
-            <button type="button" class="custom-slider-arrow custom-slider-prev" onclick="changeSlide('slider3', -1)" aria-label="Previous slide">
-              <img src="{{ asset('images/previous.png') }}" class="img-fluid" alt="Previous slide">
-            </button>
-            <button type="button" class="custom-slider-arrow custom-slider-next" onclick="changeSlide('slider3', 1)" aria-label="Next slide">
-              <img src="{{ asset('images/next.png') }}" class="img-fluid" alt="Next slide">
-            </button>
+            <div class="custom-indicators">
+              <span class="custom-dot active" onclick="changeSlide('slider3', 0)"></span>
+              <span class="custom-dot" onclick="changeSlide('slider3', 1)"></span>
+              <span class="custom-dot" onclick="changeSlide('slider3', 2)"></span>
+             
+            </div>
           </div>
         </div>
-      </div>
       <div class="col-lg-8">
         <div class="consistency-card-right">
           <h3 class="consistency-card-title">Frozen Potato DICED</h3>
@@ -292,21 +297,38 @@ applications.</p>
 
   @push('scripts')
   <script>
-    function changeSlide(sliderId, direction) {
+    // Custom Vanilla JS Slider Logic
+    function changeSlide(sliderId, index) {
       const slider = document.getElementById(sliderId);
       if (!slider) return;
+      const images = slider.querySelectorAll('.slide-img');
+      const dots = slider.querySelectorAll('.custom-dot');
 
-      const images = Array.from(slider.querySelectorAll('.slide-img'));
-      if (!images.length) return;
+      images.forEach((img, i) => {
+        img.style.display = (i === index) ? 'inline-block' : 'none';
+      });
 
-      const activeIndex = images.findIndex(image => image.style.display !== 'none');
-      const nextIndex = (activeIndex + direction + images.length) % images.length;
-
-      images.forEach((image, index) => {
-        image.style.display = index === nextIndex ? 'inline-block' : 'none';
-        image.classList.toggle('active', index === nextIndex);
+      dots.forEach((dot, i) => {
+        if (i === index) {
+          dot.classList.add('active');
+        } else {
+          dot.classList.remove('active');
+        }
       });
     }
+
+    // Optional Auto-play function
+    setInterval(() => {
+      ['slider1', 'slider2', 'slider3'].forEach(sliderId => {
+        const slider = document.getElementById(sliderId);
+        if (slider) {
+          const dots = Array.from(slider.querySelectorAll('.custom-dot'));
+          const activeIndex = dots.findIndex(dot => dot.classList.contains('active'));
+          const nextIndex = (activeIndex + 1) % dots.length;
+          changeSlide(sliderId, nextIndex);
+        }
+      });
+    }, 4000);
   </script>
   @endpush
 

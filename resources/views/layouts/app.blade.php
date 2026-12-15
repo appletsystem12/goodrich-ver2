@@ -55,7 +55,7 @@
                 <div class="product-dropdown-group">
                   <button class="product-dropdown-title" type="button">Dehydrated Vegetables</button>
                   <div class="product-dropdown-subgroup">
-                     <a href="{{ route('products.show', 'daucus-carota') }}">Daucus Carota</a>
+                     <a href="{{ route('products.show', 'dehydrated-vegetables') }}">Dehydrated Vegetables</a>
                     <a href="{{ route('products.show', 'carrot') }}">Carrot</a>
                     <a href="{{ route('products.show', 'dehydrated-cabbage') }}">Cabbage</a>
                     <a href="{{ route('products.show', 'dehydrated-beans') }}">Beans</a>
@@ -71,7 +71,7 @@
                 <div class="product-dropdown-group">
                   <button class="product-dropdown-title" type="button">Frozen Potatoes Gourmet Series</button>
                   <div class="product-dropdown-subgroup">
-                    <a href="{{ route('products.show', 'potato-stix') }}">Potato Stix</a>
+                    <a href="{{ route('products.show', 'potato-stix') }}">Potato Bytes and Stix</a>
                     <a href="{{ route('products.show', 'frozen-specialities') }}">Specialities</a>
                     {{-- <a href="{{ route('products.show', 'frozen-cube-slices') }}">Diced / Cube</a>
                     <a href="{{ route('products.show', 'french-fries') }}">French Fries</a> --}}
@@ -116,16 +116,16 @@
     <div class=" container-fluid text-center text-lg-start">
       <div class="col-lg-11 mx-lg-auto">
       <div class="row g-4 justify-content-start" >
-        <div class="col-lg-5 col-md-12">
-          {{-- <img src="{{ asset('images/footer-logo.png') }}" width="250" alt="GoodRich Cereals" class="footer-logo"> --}}
-          <div class="video_bx">
+        <div class="col-lg-3 col-md-12">
+          <img src="{{ asset('images/logo-f.gif') }}" width="300" alt="GoodRich Cereals" class="footer-logo"> 
+          {{-- <div class="video_bx">
             <video autoplay muted loop playsinline>
               <source src="{{ asset('images/videos/footer-logo.mp4') }}" type="video/mp4">
               Your browser does not support the video tag.
             </video>
-          </div>
+          </div> --}}
         </div>
-        <div class="col-lg-2 col-md-6 park-reg">
+        <div class="col-lg-3 col-md-6 park-reg">
           <h5 class="park-semibold">Useful Links</h5>
           <ul>
             <li><a href="{{ route('home') }}#products">Our Products</a></li>
@@ -151,7 +151,7 @@
             <li><a href="tel:+919991466627">+91-9991466627</a></li>
           </ul>
         </div>
-        <div class="col-lg-2 col-md-6 park-reg">
+        <div class="col-lg-3 col-md-6 park-reg">
           <h5 class="park-semibold">Our Offices</h5>
           <ul>
             <li>LONDON</li>

@@ -99,14 +99,14 @@
                   snack platters.</p>
               </div>
               <div class="slide-img-rgt">
-                <img src="{{ asset('images/potato-noisettes.png') }}" alt="French Fries">
+                <img src="{{ asset('images/Classic-French.png') }}" alt="French Fries">
               </div>
             </div>
           </div>
           <div class="carousel-item">
             <div class="slide-card">
               <div class="slide-img-container">
-                <img src="{{ asset('images/potato-noisettes.png') }}" alt="French Fries">
+                <img src="{{ asset('images/Classic-French.png') }}" alt="French Fries">
               </div>
               <div class="slide-content">
                 <h2>Classic French Fries</h2>
@@ -115,10 +115,103 @@
                   enhance their natural potato flavor.</p>
               </div>
                <div class="slide-img-rgt">
-                <img src="{{ asset('images/potato-noisettes.png') }}" alt="French Fries">
+                <img src="{{ asset('images/s-01.png') }}" alt="French Fries">
               </div>
             </div>
           </div>
+
+            <div class="carousel-item">
+            <div class="slide-card">
+              <div class="slide-img-container">
+                <img src="{{ asset('images/s-01.png') }}" alt="Tater Tots">
+              </div>
+              <div class="slide-content">
+                <h2>Tater Tots</h2>
+                <p>Bite-sized potato delights with a crispy golden exterior and fluffy centre. Perfect for appetisers, side dishes and quick-service menus.</p>
+              </div>
+               <div class="slide-img-rgt">
+                <img src="{{ asset('images/s-02.png') }}" alt="French Fries">
+              </div>
+            </div>
+          </div>
+
+            <div class="carousel-item">
+            <div class="slide-card">
+              <div class="slide-img-container">
+                <img src="{{ asset('images/s-02.png') }}" alt="Oval Hash Brown">
+              </div>
+              <div class="slide-content">
+                <h2>Oval Hash Brown</h2>
+                <p>Shredded potato patties with a satisfying crunch and tender interior. Ideal for breakfast platters, sandwiches and snacks.</p>
+              </div>
+               <div class="slide-img-rgt">
+                <img src="{{ asset('images/s-03.png') }}" alt="French Fries">
+              </div>
+            </div>
+          </div>
+
+            <div class="carousel-item">
+            <div class="slide-card">
+              <div class="slide-img-container">
+                <img src="{{ asset('images/s-03.png') }}" alt="Rectangle Hash Brown">
+              </div>
+              <div class="slide-content">
+                <h2>Rectangle Hash Brown</h2>
+                <p>Uniformly shaped potato patties with a crispy golden finish. Perfect for breakfast combinations, burgers and foodservice applications.</p>
+              </div>
+               <div class="slide-img-rgt">
+                <img src="{{ asset('images/s-04.png') }}" alt="French Fries">
+              </div>
+            </div>
+          </div>
+
+            <div class="carousel-item">
+            <div class="slide-card">
+              <div class="slide-img-container">
+                <img src="{{ asset('images/s-04.png') }}" alt="Triangle Hash Brown">
+              </div>
+              <div class="slide-content">
+                <h2>Triangle Hash Brown</h2>
+                <p>Distinctively shaped hash browns with a crunchy exterior and soft potato centre, offering excellent presentation and versatile serving options.</p>
+              </div>
+               <div class="slide-img-rgt">
+                <img src="{{ asset('images/s-05.png') }}" alt="Triangle Hash Brown">
+              </div>
+            </div>
+          </div>
+
+            <div class="carousel-item">
+            <div class="slide-card">
+              <div class="slide-img-container">
+                <img src="{{ asset('images/s-05.png') }}" alt="Vegetable Stix">
+              </div>
+              <div class="slide-content">
+                <h2>Vegetable Stix</h2>
+                <p>A delicious blend of vegetables shaped into crispy, convenient sticks. Ideal for appetisers, party snacks and vegetarian menus.</p>
+              </div>
+               <div class="slide-img-rgt">
+                <img src="{{ asset('images/s-06.png') }}" alt="French Fries">
+              </div>
+            </div>
+          </div>
+           <div class="carousel-item">
+            <div class="slide-card">
+              <div class="slide-img-container">
+                <img src="{{ asset('images/s-06.png') }}" alt="Onion Rings">
+              </div>
+              <div class="slide-content">
+                <h2>Onion Rings</h2>
+                <p>Golden, crunchy onion rings with a naturally sweet onion flavour. An excellent accompaniment to burgers, snack platters and appetisers.</p>
+              </div>
+               <div class="slide-img-rgt">
+                <img src="{{ asset('images/potato-noisettes.png') }}" alt="Potato Noisettes">
+              </div>
+            </div>
+          </div>
+
+
+
+
         </div>
         <div class="custom-carousel-control carousel-control-prev">
           <img src="{{ asset('images/previous.png') }}" width="30" alt="Back">
@@ -190,19 +283,17 @@
           <div class="expoler_card">
               <img src="{{ asset('images/cheese-ball.png') }}" class="img-fluid" />
                 <div class="expoler_content">
-                   <h4>Frozen <br> STiX </h4>
-                   <button class="btn_exp">KNOW MORE</button>
+                   <h4>Frozen <br> Noisettes </h4>
+                   <a href="/products/frozen-specialities" class="btn_exp">KNOW MORE</a>
 </div>
            </div>
         </div>
         <div class="col-lg-6 col-md-12 mb-3">
            <div class="expoler_card">
-          <img src="{{ asset('images/cheese-ball.png') }}" class="img-fluid" />
+          <img src="{{ asset('images/Potato-Slices-product.jpeg') }}" class="img-fluid" />
           <div class="expoler_content">
-            <h4>FROZEN
-Potato Slices, 
-Dices & Cubes </h4>
-            <button class="btn_exp">KNOW MORE</button>
+         <h4>FROZEN French Fries </h4>
+            <a href="/products/frozen-specialities" class="btn_exp">KNOW MORE</a>
 </div>
 </div>
         </div>
