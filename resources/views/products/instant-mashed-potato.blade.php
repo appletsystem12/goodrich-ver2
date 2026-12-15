@@ -140,7 +140,7 @@
     </div>
   </section>
 
-  <section class="GoodrichStep_sect">
+  {{-- <section class="GoodrichStep_sect">
     <div class="GoodrichStep_wrapp">
       <h3>Step Inside the World <br> of Goodrich Cereals</h3>
       <p>Explore the journey, expertise, and innovation shaping what comes to your table.</p>
@@ -148,7 +148,7 @@
         <img src="{{ asset('images/play-ic.png') }}" class="img-fluid" />
       </button>
     </div>
-  </section>
+  </section> --}}
 
   <section class="CAPABILITIES_sect">
     <div class="container">

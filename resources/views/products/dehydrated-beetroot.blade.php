@@ -14,7 +14,7 @@
 @section('content')
 <div style="overflow-x:hidden">
 
-  <section class="inner_banner_Frozen cabbage_banner {{ file_exists(public_path('images/beetroot-banner.png')) ? '' : 'beetroot_banner_plain' }}">
+  {{-- <section class="inner_banner_Frozen cabbage_banner {{ file_exists(public_path('images/beetroot-banner.png')) ? '' : 'beetroot_banner_plain' }}">
     @if (file_exists(public_path('images/beetroot-banner.png')))
     <div class="text-center">
       <img src="{{ asset('images/beetroot-banner.png') }}" class="img-fluid" />
@@ -23,6 +23,17 @@
     <div class="inner_banner_content m-0">
       <h1 class="banner-heading-title mb-3 font-92">Beetroot</h1>
        <h3 class="banner-heading-title-1" style="color:#fff">Beta Vulgaris <br> Beetroot || Vegetables</h3>
+    </div>
+  </section> --}}
+
+    <section class="inner_banner_Frozen">
+    <div class="text-center">
+      <img src="{{ asset('images/Beetroot-banner.jpeg') }}" class="img-fluid" style="width: 100%;"  />
+     
+    </div>
+    <div class="inner_banner_content">
+       <h1 class="banner-heading-title mb-3 font-92">Beetroot</h1>
+      <h3 class="banner-heading-title-1" >Beta Vulgaris <br> Beetroot || Vegetables</h3>
     </div>
   </section>
 
@@ -64,7 +75,7 @@ supported by strong procurement and quality control systems.</div>
   </section>
 
   <section class="carrot_calender_sect">
-    <img src="{{ asset('images/carrot-bg-n.png') }}" class="carrot_calender_bg" />
+    <img src="{{ asset('images/Beetroot_bg.jpg') }}" class="carrot_calender_bg" />
     <div class="container">
       <h3>beetroot</h3>
       <div class="carrot_calender_list">

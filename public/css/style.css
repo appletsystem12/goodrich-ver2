@@ -2380,8 +2380,9 @@ p.treatment-text {
 }
 
 .footer-logo {
-  max-width: 200px;
+  max-width: 300px;
   margin-bottom: 1rem;
+  border-radius: 20px;
 }
 
 .footer-bottom {
@@ -2652,7 +2653,7 @@ h3 {
     font-family: 'Sequel_Demo';
 }
 
-.expoler_card .expoler_content button.btn_exp {
+.expoler_card .expoler_content .btn_exp {
     font-weight: 400;
     font-size: 16px;
     line-height: 139%;
@@ -3367,7 +3368,7 @@ color: #332f2f;
 
   .flip-card {
     height: auto;
-    min-height: 210px;
+    min-height: 235px;
   }
 
   .centered {
@@ -4108,7 +4109,7 @@ color: #332f2f;
     left: 0;
 }
 .frozen_Specialities_wrapp {
-    padding-left:12.5%;
+    padding-left:16%;
 }
 .chips-abs-sect{
   margin-left: 16%;
@@ -4181,6 +4182,7 @@ color: #332f2f;
 
 .Versatility_inner .Versatility_rgt img {
     width: 100%;
+    border-radius: 20px;
 }
 .carrot_calender_list {
     display: flex;
@@ -4194,6 +4196,8 @@ color: #332f2f;
 .carrot_calender_list .calender_name {
     width: 65px;
     height: 65px;
+    padding: 0;
+    border: 0;
     border-radius: 100%;
     font-weight: 400;
     font-size: 19px;
@@ -4203,6 +4207,7 @@ color: #332f2f;
     display: flex;
     align-items: center;
     justify-content: center;
+    cursor: pointer;
 }
 
 .carrot_calender_list .calender_name.active {
@@ -4448,7 +4453,9 @@ color: #fff;
     z-index: 2;
     margin-top: -44px;
 }
-
+.treatment-section img{
+  border-radius: 20px;
+}
 .reliable-solutions-overlap .tailored-banner-wrapper {
     bottom: 0;
 }
@@ -4626,28 +4633,8 @@ color: #332f2f;
   align-items: center;
   min-height: 245px;
 }
-.swiper-wrapper{
-  position: relative;
-}
-.swiper-wrapper:after {
-    content: "";
-    background: url(../images/journ-7.png);
-    width: 33px;
-    height: 30px;
-    position: absolute;
-    left: 0;
-    bottom: 34%;
-}
-.swiper-wrapper:before {
-     z-index: 1;
-    content: "";
-    background: url(../images/journ-6.png);
-    width: 33px;
-    height: 30px;
-    position: absolute;
-    right: 0;
-    bottom: 34%;
-}
+
+
 .time-line-box .status {
   padding: 0px 10px;
   display: flex;
@@ -4712,6 +4699,10 @@ color: #0e4721;
 }
 .journey-product-visual {
     height: 130px;
+}
+
+.video-banner-wrap.video_bx {
+    min-height: 100vh;
 }
 .journey-copy {
   margin: 0 auto;
@@ -4941,6 +4932,22 @@ color: #141313;
   border-radius: 27px;
 }
 
+.custom-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #0E4721;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.custom-dot.active {
+  background-color: #0E4721;
+}
+
+
 .product_list .product_card_content {
   position: relative;
   background: #fff;
@@ -5161,7 +5168,7 @@ color: #141313;
 
 .premium_bt_text {
   position: absolute;
-  bottom: 10%;
+  bottom: 5%;
   width: 40%;
   right: 50%;
   transform: translate(-50%, -50%);
@@ -5223,7 +5230,18 @@ section.premium_born_sect {
   text-align: left;
   width: 30%;
 }
+.blink {
+  animation: blink 1s ease-in-out infinite;
+}
 
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
 .facilities_sect .facilities_wrapp .facilities_lft h3 {
   font-weight: 400;
   font-size: 18px;
@@ -5358,7 +5376,12 @@ section.premium_born_sect {
 .facilities_adv_wrap  .rgt_bx {
     width: 75%;
 }
-
+.jw_made_wrap .card_hw_md.mt-50 {
+    margin-top: 90px;
+}
+.mt-175{
+  margin-top: 175px;
+}
 .facilities_adv_wrap  .rgt_bx .img_bx {}
 
 .facilities_adv_wrap  .rgt_bx .img_bx img {
@@ -5366,6 +5389,58 @@ section.premium_born_sect {
     width: 100%;
     height: 420px;
     object-fit: cover;
+}
+
+.manufacturing-technology-carousel {
+  position: relative;
+}
+
+.manufacturing-technology-carousel .carousel-control-prev,
+.manufacturing-technology-carousel .carousel-control-next {
+  width: 48px;
+  height: 48px;
+  top: 50%;
+  bottom: auto;
+  margin-top: -24px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(14, 71, 33, 0.82);
+  opacity: 1;
+}
+
+.manufacturing-technology-carousel .carousel-control-prev {
+  left: 16px;
+}
+
+.manufacturing-technology-carousel .carousel-control-next {
+  right: 16px;
+}
+
+.manufacturing-technology-indicators {
+  position: absolute;
+  left: 50%;
+  right: auto;
+  bottom: 14px;
+  width: auto;
+  margin: 0;
+  padding: 6px 8px;
+  transform: translateX(-50%);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.manufacturing-technology-indicators [data-bs-target] {
+  width: 9px;
+  height: 9px;
+  margin: 0 4px;
+  border: 0;
+  border-radius: 50%;
+  background-color: #606060;
+  opacity: 1;
+}
+
+.manufacturing-technology-indicators .active {
+  background-color: var(--green-primary);
 }
 .manfi_sect {
   position: relative;
@@ -5393,7 +5468,9 @@ section.premium_born_sect {
     content: '';
 }
 
-.manfi_sect .facilities-carousel .carousel-item {}
+.manfi_sect .facilities-carousel .carousel-item {
+  display: block;
+}
 
 .manfi_sect .facilities-carousel .carousel-item .manfig_card {
   background: #093d17;
@@ -5654,7 +5731,7 @@ section.mt-5.factorySLider_sect {
 }
 
 .jw_made_bm_bx-2 {
-    margin-left: -22%;
+    margin-left: -13%;
 }
 .jw_made_bm_bx h4 {
     text-align: center;
@@ -5664,7 +5741,7 @@ section.mt-5.factorySLider_sect {
     margin-right: -60px;
 }
 .jw_made_bm_cont .img_bm {
-    width: 620px;
+    width: 570px;
 }
 .card_hw_md h4 ,.btm_subtabtile{
     font-weight: 400;
@@ -6330,7 +6407,9 @@ gap: 20px;
 }
 .versatility_sect .img_bx  img {
     width: 100%;
+    border-radius: 20px;
 }
+
  .subtitle-text {
     font-weight: 400;
     font-size: 19px;
@@ -7282,28 +7361,46 @@ section#contact {
 .manfi_sect_wrap ul {
     width: 87%;
 }
-.premium_bt_text{    width: 50%;
+.premium_bt_text{    width: 60%;
 }
 .rd_team_inner {
     bottom: 5%;
     width: 55%;
     left: 50%;
 }
+.prouct_quality_text{ bottom: -25%;
+}
+.frozen_Specialities_wrapp {
+    padding-left: 11%;
+}
 }
 @media (min-width: 1366px) and (max-width: 1520px) {
 .chips-abs-sect {
     margin-left: 6%;
-}}
+}
+.frozen_Specialities_wrapp {
+    padding-left: 8%;
+}
+}
 
 @media (min-width: 1366px) and (max-width: 1440px) {
 .rd_team_inner{
           width: 58%;
+}
+.frozen_Specialities_wrapp{
+      padding-left: 3.5%;
 }
 
 }
 
 
 @media (min-width: 1020px) and (max-width: 1366px) {
+  .premium_bt_text{
+    bottom: -4%;
+  }
+  .prouct_quality_text{
+    bottom: -32%;
+  }
   .banner_img{
     width: 850px
   }
@@ -7415,7 +7512,7 @@ section#contact {
 }
 .ormission_section{    margin-top: 195px;}
 }
-@media (min-width: 991px) and (max-width: 1280px) {
+@media (min-width: 991px) and (max-width: 1300px) {
   .premium_sect .col-lg-4 {
     width: 50%;
 }
@@ -7424,6 +7521,9 @@ section#contact {
 }
 .ing-abs{
   width: 35%;
+}
+.font-92{
+  font-size: 62px;
 }
 .real-potato-section {
     min-height: 485px;
@@ -7447,20 +7547,17 @@ section#contact {
 .left_bx_tractor {
     width: 50%;
 }
-.font-92 {
-    font-size: 72px;
-}
 .carrot_calender_sect {
   min-height: 385px;
 }
 .premium_bt_text {
     width: 60%;
-    bottom: 6%;
+  
 }
 .slide-content h2 {
     font-size: 36px;
 }
-.prouct_quality_text {bottom: -12%;}
+
 .facilities_sect .facilities_wrapp .facilities_rgt {
     width: 60%;
 }
@@ -7779,7 +7876,12 @@ manfi_sect {
 .Application_wrapp ul li {
     width: 150px;
 }
-
+.jw_made_wrap .card_hw_md.mt-50 {
+    margin-top: 0px;
+}
+.mt-175{
+  margin-top: 0px;
+}
 .aquafeed_sect .header_title {
     width: 90%;
 }
@@ -7803,7 +7905,9 @@ manfi_sect {
     text-align: right;
     width: 100%;
 }
-
+.video-banner-wrap.video_bx{
+  min-height: 400px;
+}
 .channel_sect .header_title img {
     width: 100%;
 }
@@ -7897,7 +8001,9 @@ manfi_sect {
     margin: 0 auto;
     width: 85%;
 }
-
+.site-footer{
+  overflow: hidden;
+}
 .slices_sect .slices_row .slices_cont h3 {
     font-size: 20px;
 }
@@ -7913,7 +8019,20 @@ manfi_sect {
 .rgt_bx_slices .list_wrap_slices .list_slices p {
     font-size: 14px;
 }
+section.inner_banner_Frozen.about_banner {
+    position: relative;
+}
+section.inner_banner_Frozen.about_banner h1.banner-heading-title-2 {
+    font-size: 28px;
+}
 
+.inner_banner_Frozen.about_banner img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    object-fit: cover;
+}
 .bowl_bx {
     width: 300px;
     bottom: -80%;
@@ -8125,7 +8244,8 @@ section.CraftedCravings_sect {
   }
 
   .product_sect {
-    padding: 0px !important;
+    padding:30px 0 0px !important;
+
   }
   .premium_sect .primeum_yellow_card .primeum_yellow_card_text {
     width: 85%;
@@ -8325,9 +8445,15 @@ section.slices_sect{
     padding: 8px 12px;
 }
 
-
+.row.product-list-item {
+    margin: 0;
+    padding: 0;
+}
+.row.product-list-item .col-lg-6.col-md-12.col-sm-12 {
+    padding: 0;
+}
   .ormission_section-img-mob {
-    height: 110vh;
+    height: 120vh;
     width: 100%;
   }
 .daucus-title {
@@ -8380,7 +8506,9 @@ section.slices_sect{
 .CRISPY_sect .heading_title h3 {
     font-size: 32px;
 }
-
+.ingredient_wrapp .ingredient_cont{
+  padding-top: 22%;
+}
 .CRISPY_bg {
     margin-top: -100px;
 }
@@ -8717,7 +8845,7 @@ section.banner-inner-page {}
 
 .manfig_card {}
 
-.manfi_sect .facilities-carousel .carousel-item .manfig_card {
+.manfi_sect .facilities-carousel  .manfig_card {
     display: grid;
     position: relative;
 }
@@ -8734,7 +8862,7 @@ section.banner-inner-page {}
     background: #efe9e6;
 }
 
-.manfi_sect .facilities-carousel .carousel-item .manfig_card .manfig_img img {
+.manfi_sect .facilities-carousel .carousel-item .manfig_img img {
     height: 320px;
     margin-bottom: 20px;
 }
@@ -8742,7 +8870,14 @@ section.banner-inner-page {}
 .manfi_sect .bg_img {
     display: none;
 }
+.chips-container-inner {
+    width: 100%;
+    padding-left: 0px!important;
+}
 
+.chips-container {
+    width: 100%;
+}
 .manfi_sect_wrap {
     position: initial;
     transform: initial;
@@ -8995,7 +9130,7 @@ max-width: 100%!important;
     width: 70%;
 }
 
-.expoler_card .expoler_content button.btn_exp {
+.expoler_card .expoler_content .btn_exp {
     font-size: 14px;
     padding: 4px 12px;
 }

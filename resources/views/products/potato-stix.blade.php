@@ -18,7 +18,7 @@
      
     </div>
     <div class="inner_banner_content">
-       <h1 class="banner-heading-title mb-3 font-92">Frozen Potato Stix</h1>
+       <h1 class="banner-heading-title mb-3 font-92"> Potato Bytes and Stix  </h1>
       <h3 class="banner-heading-title-1" style="color:#fff">Not Your Regular Fries.<br> Not Your Regular <br>Potato Product.</h3>
     </div>
   </section>
@@ -140,8 +140,8 @@
 
   <section class="position-relative">
     <div>
-      <img src="{{ asset('images/perfect-partner.png') }}" class="img-fluid d-none d-lg-block" />
-      <img src="{{ asset('images/perfect-partner-mob.png') }}" class="img-fluid d-lg-none" />
+      <img src="{{ asset('images/perfect-partner.jpeg') }}" class="img-fluid" style="width: 100%" />
+      
     </div>
     <div class="per-abs">
       <div class="bill prt lh-1">Perfect Partner</div>
@@ -159,19 +159,17 @@
           <div class="expoler_card">
               <img src="{{ asset('images/cheese-ball.png') }}" class="img-fluid" />
                 <div class="expoler_content">
-                   <h4>Frozen <br> STiX </h4>
-                   <button class="btn_exp">KNOW MORE</button>
+                   <h4>Frozen <br> Noisettes </h4>
+                   <a href="/products/frozen-specialities" class="btn_exp">KNOW MORE</a>
 </div>
            </div>
         </div>
         <div class="col-lg-6 col-md-12 mb-3">
            <div class="expoler_card">
-          <img src="{{ asset('images/cheese-ball.png') }}" class="img-fluid" />
+          <img src="{{ asset('images/Potato-Slices-product.jpeg') }}" class="img-fluid" />
           <div class="expoler_content">
-            <h4>FROZEN
-Potato Slices, 
-Dices & Cubes </h4>
-            <button class="btn_exp">KNOW MORE</button>
+            <h4>FROZEN French Fries </h4>
+            <a href="/products/frozen-specialities" class="btn_exp">KNOW MORE</a>
 </div>
 </div>
         </div>

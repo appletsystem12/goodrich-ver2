@@ -64,7 +64,7 @@ supported by strong procurement and quality control systems.</div>
   </section>
 
   <section class="carrot_calender_sect">
-    <img src="{{ asset('images/carrot-bg-n.png') }}" class="carrot_calender_bg" />
+    <img src="{{ asset('images/Garlic_bg.jpg') }}" class="carrot_calender_bg" />
     <div class="container">
       <h3>garlic</h3>
       <div class="carrot_calender_list">
@@ -101,7 +101,7 @@ speciﬁcations tailored to speciﬁc applications and processing
 conditions.</p>
            </div>
              <div class="col-lg-6 d-flex flex-column gap-3">
-          <div><img src="{{ asset('images/option-a-n.png') }}" alt="Garlic Treatment Options" width="600" class="img-fluid" /></div>
+          <div><img src="{{ asset('images/image_11.webp') }}" alt="Garlic Treatment Options" width="600" class="img-fluid" /></div>
 </div>
 </div>
 <div class="row align-items-center">
@@ -114,7 +114,7 @@ seasonings, ready meals, and convenience foods, where it
 contributes bold ﬂavor and aroma.</p>
         </div>
         <div class="col-lg-6 d-flex flex-column gap-3 mt-3">
-          <div><img src="{{ asset('images/option-b-n.png') }}" alt="Garlic Applications" width="600" class="img-fluid" /></div>
+          <div><img src="{{ asset('images/image_12.webp') }}" alt="Garlic Applications" width="600" class="img-fluid" /></div>
         </div>
       </div>
     </div>

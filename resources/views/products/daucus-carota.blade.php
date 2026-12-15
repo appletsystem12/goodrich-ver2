@@ -1,4 +1,5 @@
 {{-- Product page: Dehydrated Vegetables (Daucus Carota). --}}
+{{-- Product page: Dehydrated Vegetables (Daucus Carota). --}}
 @extends('layouts.app')
 
 @section('title', 'Dehydrated Vegetables | GoodRich Cereals')

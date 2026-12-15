@@ -193,7 +193,7 @@ richer potato taste.</p>
           </table>
         </div>
         <div class="ing-bag-row">
-          <img src="{{ asset('images/potato-bags-n.png') }}" style="width: 460px" class="img-fluid">
+          <img src="{{ asset('images/bag-h.png') }}" style="width: 460px" class="img-fluid">
         </div>
       </div>
     </div>

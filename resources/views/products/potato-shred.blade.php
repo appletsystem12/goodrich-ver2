@@ -18,7 +18,7 @@
       
     </div>
     <div class="inner_banner_content">
-       <h1 class="banner-heading-title mb-3">Potato Shreds/Slices/Cubes</h1>
+       <h1 class="banner-heading-title font-92 mb-3">Potato Shreds/Slices/Cubes</h1>
        <h3 class="banner-heading-title-1">Ready-to-Cook <br> potato solutions <br> for every recipe</h3>
     </div>
   </section>
@@ -201,7 +201,7 @@ handling, and reliable rehydration performance.</p>
             </table>
           </div>
           <div class="ing-bag-row">
-            <img src="{{ asset('images/potato-bags.png') }}" class="img-fluid">
+            <img src="{{ asset('images/bag-h.png') }}" class="img-fluid" style="width: 460px">
           </div>
         </div>
       </div>

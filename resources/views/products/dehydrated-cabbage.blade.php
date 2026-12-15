@@ -95,7 +95,7 @@ speciﬁcations tailored to speciﬁc applications and processing
 conditions.</p>
            </div>
              <div class="col-lg-6 d-flex flex-column gap-3">
-          <div><img src="{{ asset('images/option-a-n.png') }}" alt="Carrot Applications" width="600" class="img-fluid" /></div>
+          <div><img src="{{ asset('images/image_03.webp') }}" alt="Cabbage Applications" width="600" class="img-fluid" /></div>
 </div>
 </div>
 <div class="row align-items-center">
@@ -108,7 +108,7 @@ and pasta products, convenience foods, and dehydrated meal
 systems, where it contributes to texture, ﬂavor, and visual appeal.</p>
         </div>
         <div class="col-lg-6 d-flex flex-column gap-3 mt-3">
-          <div><img src="{{ asset('images/option-b-n.png') }}" alt="Carrot Applications" width="600" class="img-fluid" /></div>
+          <div><img src="{{ asset('images/image_04.webp') }}" alt="Cabbage Applications" width="600" class="img-fluid" /></div>
         </div>
       </div>
     </div>

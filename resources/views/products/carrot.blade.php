@@ -88,12 +88,14 @@
     </div>
   </section>
 
-  <section class="treatment-section">
+
+
+      <section class="treatment-section">
     <div class="container container-fluid">
       <div class="row align-items-center">
         <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
-          <h2 class="treatment-title sequel">Treatment and Ingredient Options</h2>
-          <p class="treatment-text">Controlled heat treatment options such as infrared processing and
+             <h4 class="treatment-title sequel">Treatment and Ingredient Options</h4>
+         <p class="treatment-text">Controlled heat treatment options such as infrared processing and
             steam sterilization can be applied to achieve microbiological reduction or incorporate a
             validated kill step, depending on application requirements. The product range is available
             in all-natural formats, with options to support non-GMO and clean-label formulations.</p>
@@ -103,6 +105,13 @@
             to specific applications and processing conditions.</p>
           <p class="treatment-text mb-5">Select grades are also available for cost-optimized applications,
             depending on end-use requirements.</p>
+           </div>
+             <div class="col-lg-6 d-flex flex-column gap-3">
+          <div><img src="{{ asset('images/option-a.png') }}" alt="Carrot Applications" width="600" class="img-fluid" /></div>
+</div>
+</div>
+<div class="row align-items-center">
+        <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
           <h2 class="treatment-title sequel">Carrot Applications</h2>
           <p class="treatment-text mb-0">Goodrich dehydrated carrots are used across a wide range of food
             applications including seasoning blends, dressings, soups, sauces, ready meals, and snack
@@ -110,9 +119,8 @@
             formulations, meat systems, and plant-based applications, as well as pet food formulations,
             where they contribute to color, texture, and nutritional value.</p>
         </div>
-        <div class="col-lg-6 d-flex flex-column gap-3">
-          <div><img src="{{ asset('images/option-a.png') }}" alt="Carrot Applications" width="600" class="img-fluid" /></div>
-          <div><img src="{{ asset('images/option-b.png') }}" alt="Carrot Applications" width="600" class="img-fluid" /></div>
+        <div class="col-lg-6 d-flex flex-column gap-3 mt-3">
+          <div><img src="{{ asset('images/image_18.jpeg') }}" alt="Carrot Applications" width="600" class="img-fluid" /></div>
         </div>
       </div>
     </div>
